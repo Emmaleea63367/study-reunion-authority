@@ -1,0 +1,27 @@
+[
+  {
+    "id": "A-1",
+    "role": "guardian",
+    "status": "active"
+  },
+  {
+    "id": "A-2",
+    "role": "delegate",
+    "status": "active"
+  },
+  {
+    "id": "A-3",
+    "role": "contact",
+    "status": "active"
+  },
+  {
+    "id": "A-4",
+    "role": "guardian",
+    "status": "active"
+  },
+  {
+    "id": "A-5",
+    "role": "controller",
+    "status": "active"
+  }
+]

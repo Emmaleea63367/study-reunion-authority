@@ -1,0 +1,65 @@
+{
+  "adults": {
+    "fields": [
+      "id",
+      "role",
+      "status"
+    ],
+    "references": {}
+  },
+  "pupils": {
+    "fields": [
+      "id",
+      "group",
+      "choice",
+      "day"
+    ],
+    "references": {}
+  },
+  "relationships": {
+    "fields": [
+      "id",
+      "pupil",
+      "adult",
+      "kind",
+      "from_time",
+      "until_time"
+    ],
+    "references": {
+      "pupil": "pupils",
+      "adult": "adults"
+    }
+  },
+  "requests": {
+    "fields": [
+      "id",
+      "pupil",
+      "guardian",
+      "adult",
+      "venue",
+      "created_at",
+      "limit_at"
+    ],
+    "references": {
+      "pupil": "pupils",
+      "guardian": "adults",
+      "adult": "adults"
+    }
+  },
+  "observations": {
+    "fields": [
+      "id",
+      "source",
+      "observed_at",
+      "received_at",
+      "kind",
+      "pupil",
+      "adult",
+      "venue",
+      "related"
+    ],
+    "references": {
+      "pupil": "pupils"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R-18",
+    "pupil": "L-31",
+    "adult": "A-1",
+    "kind": "guardian",
+    "from_time": 480,
+    "until_time": 1020
+  },
+  {
+    "id": "R-19",
+    "pupil": "L-31",
+    "adult": "A-3",
+    "kind": "contact",
+    "from_time": 480,
+    "until_time": 1020
+  },
+  {
+    "id": "R-20",
+    "pupil": "L-32",
+    "adult": "A-4",
+    "kind": "guardian",
+    "from_time": 480,
+    "until_time": 1020
+  }
+]

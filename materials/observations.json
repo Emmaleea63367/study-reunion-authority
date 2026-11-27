@@ -1,0 +1,68 @@
+[
+  {
+    "id": "E-11",
+    "source": "east-desk",
+    "observed_at": 532,
+    "received_at": 532,
+    "kind": "transfer_started",
+    "pupil": "L-31",
+    "adult": "",
+    "venue": "east",
+    "related": ""
+  },
+  {
+    "id": "E-12",
+    "source": "west-desk",
+    "observed_at": 545,
+    "received_at": 570,
+    "kind": "transfer_received",
+    "pupil": "L-31",
+    "adult": "",
+    "venue": "west",
+    "related": "E-11"
+  },
+  {
+    "id": "E-13",
+    "source": "school",
+    "observed_at": 550,
+    "received_at": 550,
+    "kind": "limited_pending",
+    "pupil": "L-31",
+    "adult": "A-2",
+    "venue": "",
+    "related": ""
+  },
+  {
+    "id": "E-14",
+    "source": "school",
+    "observed_at": 550,
+    "received_at": 572,
+    "kind": "limited_confirmed",
+    "pupil": "L-31",
+    "adult": "A-2",
+    "venue": "",
+    "related": "E-13"
+  },
+  {
+    "id": "E-15",
+    "source": "guide",
+    "observed_at": 558,
+    "received_at": 580,
+    "kind": "physically_released",
+    "pupil": "L-31",
+    "adult": "A-2",
+    "venue": "west",
+    "related": "P-21"
+  },
+  {
+    "id": "E-16",
+    "source": "school",
+    "observed_at": 550,
+    "received_at": 560,
+    "kind": "outside_pending_scope",
+    "pupil": "L-32",
+    "adult": "",
+    "venue": "",
+    "related": "E-13"
+  }
+]
