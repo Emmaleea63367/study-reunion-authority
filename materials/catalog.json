@@ -60,6 +60,9 @@
     ],
     "references": {
       "pupil": "pupils"
+    },
+    "optional_references": {
+      "adult": "adults"
     }
   }
 }
